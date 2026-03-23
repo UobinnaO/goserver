@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+
+# Copy app code
+COPY main.py .
+COPY books/ books/
+
+# Run the program
+CMD ["python", "main.py"]

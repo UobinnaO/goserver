@@ -1,0 +1,11 @@
+FROM debian:stable-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY main.py .
+COPY books/ ./books/
+
+CMD ["python3", "main.py"]

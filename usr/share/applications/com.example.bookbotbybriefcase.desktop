@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Bookbot by briefcase
+Exec=/usr/bin/bookbotbybriefcase %F
+Icon=com.example.bookbotbybriefcase
+Categories=Utility;
+Comment=My first application
+StartupWMClass=bookbotbybriefcase

@@ -1,0 +1,11 @@
+FROM ubuntu:noble
+
+# COPY build/bookbotbybriefcase/ubuntu/noble/bookbotbybriefcase-0.0.1/usr/ /usr/
+COPY usr/ /usr/
+
+RUN apt-get update && \
+    apt-get install --no-install-recommends -y python3.12 && \
+    rm -rf /var/lib/apt/lists/*
+
+ENTRYPOINT ["/usr/bin/bookbotbybriefcase"]
+    
